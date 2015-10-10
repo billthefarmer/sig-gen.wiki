@@ -7,7 +7,7 @@ An android signal generator with twirly knob.
 
 ![](https://github.com/billthefarmer/billthefarmer.github.io/raw/master/images/SigGen-small.png)
 
-![](https://github.com/billthefarmer/billthefarmer.github.io/raw/master/images/SigGen-10.png)
+![](https://github.com/billthefarmer/billthefarmer.github.io/raw/master/images/SigGen-large.png)
 
  *  Frequency range 10Hz - 25KHz
  *  Level range 0dB - -80dB 
