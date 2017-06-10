@@ -17,13 +17,9 @@ arrow buttons above. The two bookmark buttons below the frequency knob
 show if there are bookmarks and will go to the next lower or higher
 bookmark if it exists.
 
-The toolbar items are, from left to right:
- * **Exact** - Prompt for an exact frequency
- * **Bookmark** - Save the current frequency as a bookmark
- * **Sleep** - Prevent the device from sleeping
- * **Settings** - Show the settings.
+To remove a bookmark, go to it and touch the toolbar bookmark button.
  
- ### Settings
+### Settings
 There is only one setting, to hide the fine frequency adjustment
-buttons if they overlap the mute button. The app attempts to detect
-this and will change this setting if needed.
+buttons if they overlap the mute button on small phones. The app
+attempts to detect this and will change this setting if needed.
