@@ -5,15 +5,25 @@ An android signal generator with twirly knob.
 
 ![](https://github.com/billthefarmer/billthefarmer.github.io/raw/master/images/SigGen.png)
 
-![](https://github.com/billthefarmer/billthefarmer.github.io/raw/master/images/SigGen-small.png)
-
  *  Frequency range 10Hz - 25KHz
  *  Level range 0dB - -80dB 
- *  Wake lock icon
+ *  Frequency bookmarks
 
-###Using
-
+### Using
 The frequency knob responds to finger twirling. The fine frequency and
 level sliders allow for fine adjustments of frequency and output
 level. The frequency knob is also adjustable using the left and right
-arrow buttons.
+arrow buttons above. The two bookmark buttons below the frequency knob
+show if there are bookmarks and will go to the next lower or higher
+bookmark if it exists.
+
+The toolbar items are, from left to right:
+ * **Exact** - Prompt for an exact frequency
+ * **Bookmark** - Save the current frequency as a bookmark
+ * **Sleep** - Prevent the device from sleeping
+ * **Settings** - Show the settings.
+ 
+ ### Settings
+There is only one setting, to hide the fine frequency adjustment
+buttons if they overlap the mute button. The app attempts to detect
+this and will change this setting if needed.
